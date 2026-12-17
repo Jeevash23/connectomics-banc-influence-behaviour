@@ -1,0 +1,321 @@
+{
+ "note": "Post hoc descriptive counts for manuscript version 2, 16 December 2026. Not part of the frozen protocol.",
+ "two_classes_all_units": {
+  "per_class": {
+   "all_legs": 0.5502645502645502,
+   "front_legs": 0.6976744186046512
+  },
+  "macro": 0.6239694844346007
+ },
+ "s3_fixed_negatives": {
+  "all_legs": {
+   "all_units": 0.5502645502645502,
+   "n_pos": 27,
+   "n_neg": 28,
+   "kept_positives_vs_all_negatives": 0.35714285714285715,
+   "n_kept_pos": 13,
+   "removed_positives_vs_all_negatives": 0.7295918367346939,
+   "n_removed_pos": 14
+  },
+  "front_legs": {
+   "all_units": 0.6976744186046512,
+   "n_pos": 12,
+   "n_neg": 43,
+   "kept_positives_vs_all_negatives": 0.48255813953488375,
+   "n_kept_pos": 4,
+   "removed_positives_vs_all_negatives": 0.8052325581395349,
+   "n_removed_pos": 8
+  }
+ },
+ "cande_vote_alone": {
+  "units": 23,
+  "list": [
+   "DNa05",
+   "DNa07",
+   "DNa08",
+   "DNb03",
+   "DNb05",
+   "DNb06",
+   "DNc02",
+   "DNg01",
+   "DNg03",
+   "DNg09",
+   "DNg10",
+   "DNg13",
+   "DNg16",
+   "DNg17",
+   "DNg26",
+   "DNp05",
+   "DNp07",
+   "DNp15",
+   "DNp16",
+   "DNp18",
+   "DNp20",
+   "DNp26",
+   "DNp29"
+  ],
+  "listed_source_cande_only": 7,
+  "listed_list": [
+   "DNc02",
+   "DNg01",
+   "DNg03",
+   "DNp05",
+   "DNp20",
+   "DNp26",
+   "DNp29"
+  ],
+  "with_other_listed_sources": 16,
+  "others_no_effect_or_no_vote": 12,
+  "others_outranked_by_free_cande": 4,
+  "outranked_list": [
+   "DNa07",
+   "DNg13",
+   "DNg17",
+   "DNp07"
+  ],
+  "other_source_namiki": 12,
+  "namiki_no_effect_or_no_vote": 10,
+  "detail": {
+   "DNa05": {
+    "Namiki2022": "none"
+   },
+   "DNa07": {
+    "Namiki2022": "wings"
+   },
+   "DNa08": {
+    "Namiki2022": "none"
+   },
+   "DNb03": {
+    "Namiki2022": "none"
+   },
+   "DNb05": {
+    "Liessem2025": "none"
+   },
+   "DNb06": {
+    "Namiki2022": "none"
+   },
+   "DNc02": {},
+   "DNg01": {},
+   "DNg03": {},
+   "DNg09": {
+    "Namiki2022": "none"
+   },
+   "DNg10": {
+    "Namiki2022": "no vote (records uncertain or not single-type main)"
+   },
+   "DNg13": {
+    "Yang2024": "all_legs"
+   },
+   "DNg16": {
+    "Braun2024": "none",
+    "Sapkal2026": "none"
+   },
+   "DNg17": {
+    "Namiki2022": "wings"
+   },
+   "DNg26": {
+    "Namiki2022": "none"
+   },
+   "DNp05": {},
+   "DNp07": {
+    "Ache2019": "all_legs",
+    "Liessem2025": "all_legs"
+   },
+   "DNp15": {
+    "Namiki2022": "none"
+   },
+   "DNp16": {
+    "Namiki2022": "none"
+   },
+   "DNp18": {
+    "Namiki2022": "none"
+   },
+   "DNp20": {},
+   "DNp26": {},
+   "DNp29": {}
+  },
+  "kept_by_s3": 16,
+  "kept_list": [
+   "DNa05",
+   "DNa07",
+   "DNa08",
+   "DNb03",
+   "DNc02",
+   "DNg01",
+   "DNg03",
+   "DNg09",
+   "DNg10",
+   "DNg16",
+   "DNg17",
+   "DNp05",
+   "DNp16",
+   "DNp18",
+   "DNp26",
+   "DNp29"
+  ],
+  "kept_not_cande_alone": {
+   "DNg11": [
+    "Braun2024",
+    "Guo2022"
+   ],
+   "DNp28": [
+    "Steinfath2025"
+   ],
+   "DNp60": [
+    "Cao2026"
+   ],
+   "DNpe050": [
+    "Cao2026"
+   ]
+  },
+  "removed_by_s3": 7
+ },
+ "conflict": {
+  "units": 24,
+  "competing_included_class": 7,
+  "still_vote": 3,
+  "no_effect_only": 14,
+  "lists": {
+   "competing_included_class": [
+    "DNa07",
+    "DNg13",
+    "DNg17",
+    "DNp01",
+    "DNp04",
+    "DNp07",
+    "DNp10"
+   ],
+   "still_vote": [
+    "DNb01",
+    "DNp02",
+    "DNp09"
+   ],
+   "no_effect_only": [
+    "DNa05",
+    "DNa08",
+    "DNb03",
+    "DNb05",
+    "DNb06",
+    "DNg09",
+    "DNg12",
+    "DNg14",
+    "DNg16",
+    "DNg26",
+    "DNp15",
+    "DNp16",
+    "DNp18",
+    "DNp28"
+   ]
+  },
+  "no_effect_sources": {
+   "DNa05": [
+    "Namiki2022"
+   ],
+   "DNa08": [
+    "Namiki2022"
+   ],
+   "DNb03": [
+    "Namiki2022"
+   ],
+   "DNb05": [
+    "Liessem2025"
+   ],
+   "DNb06": [
+    "Namiki2022"
+   ],
+   "DNg09": [
+    "Namiki2022"
+   ],
+   "DNg12": [
+    "Namiki2022"
+   ],
+   "DNg14": [
+    "Namiki2022"
+   ],
+   "DNg16": [
+    "Braun2024",
+    "Sapkal2026"
+   ],
+   "DNg26": [
+    "Namiki2022"
+   ],
+   "DNp15": [
+    "Namiki2022"
+   ],
+   "DNp16": [
+    "Namiki2022"
+   ],
+   "DNp18": [
+    "Namiki2022"
+   ],
+   "DNp28": [
+    "Namiki2022"
+   ]
+  },
+  "no_effect_only_from_namiki": 12,
+  "namiki_no_effect_text": [
+   "no detectable change in wingbeat amplitude"
+  ]
+ },
+ "match_methods": {
+  "exact": 48,
+  "synonym": 4,
+  "family": 3
+ },
+ "family_units": [
+  "DNg02",
+  "DNg12",
+  "oviDN"
+ ],
+ "agreement": {
+  "records_in_both": 64,
+  "compared": 55,
+  "sealed_uncertain_left_out": 9,
+  "share_agreeing_of_all": 0.859375
+ },
+ "s3_alternative_match": {
+  "units": {
+   "DNa08": {
+    "primary_class": "all_legs",
+    "kept_by_s3": true
+   },
+   "aSP22": {
+    "primary_class": "abdomen",
+    "kept_by_s3": false
+   }
+  },
+  "kept_abdomen_units_under_alternative": 1,
+  "kept_all_legs_units_under_alternative": 12
+ },
+ "s3_abdomen": {
+  "abdomen_units": 6,
+  "removed": 6
+ },
+ "n4_share_of_above_chance_kept": 0.6161776414548713,
+ "worked_example": {
+  "oviDN": {
+   "primary_class": "abdomen",
+   "class_scores": {
+    "all_legs": 0.03343126593253298,
+    "front_legs": -0.20220717113120018,
+    "wings": -1.1378946764421747,
+    "abdomen": 1.9412824916864029
+   },
+   "top_class": "abdomen",
+   "rank_on_own_class": 3,
+   "of": 55
+  },
+  "MDN": {
+   "primary_class": "all_legs",
+   "class_scores": {
+    "all_legs": 0.831683040331145,
+    "front_legs": 0.221023857587051,
+    "wings": -0.7944797510281338,
+    "abdomen": -0.08265951304998417
+   },
+   "top_class": "all_legs",
+   "rank_on_own_class": 9,
+   "of": 55
+  }
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "source": "cloud spend (hours x spot price at launch) from the job tool's ledger, read 18 Oct 2026 21:35 +0530; its status check afterwards showed no P5 machine",
+ "machines": {
+  "pilot": {"type": "c7a.4xlarge", "hours": 0.21, "cost_usd": 0.066},
+  "end_to_end_check": {"type": "c7a.8xlarge", "hours": 0.17, "cost_usd": 0.103},
+  "primary_run": {"type": "c7a.16xlarge", "hours": 1.04, "cost_usd": 0.983}
+ },
+ "p5_total_usd": 1.152,
+ "laptop_download_primary_run_mb": 37,
+ "null_profile_files_left_on_box": 192,
+ "null_profile_files_left_on_box_mb": 32
+}

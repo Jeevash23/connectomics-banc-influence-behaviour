@@ -1,0 +1,7 @@
+renormalise on measured edges, max |norm diff|: 0.0
+N1 {'edges': 3912, 'out_degree_same': True, 'in_degree_same': True, 'out_strength_same': False, 'in_strength_same': False, 'count_multiset_same': True, 'pairs_retained': 1.0, 'self_loops': 0, 'repeated_pairs': 0, 'max_row_weight_sum': 1.0, 'label_block_counts_same': True, 'boundary_edges_same': True}
+N2 {'edges': 3912, 'out_degree_same': True, 'in_degree_same': True, 'out_strength_same': True, 'in_strength_same': False, 'count_multiset_same': True, 'pairs_retained': 0.044734151329243355, 'self_loops': 13, 'repeated_pairs': 86, 'max_row_weight_sum': 1.0, 'label_block_counts_same': False, 'boundary_edges_same': False}
+N3 {'edges': 3912, 'out_degree_same': True, 'in_degree_same': True, 'out_strength_same': True, 'in_strength_same': False, 'count_multiset_same': True, 'pairs_retained': 0.5677402862985685, 'self_loops': 6, 'repeated_pairs': 41, 'max_row_weight_sum': 1.000001, 'label_block_counts_same': True, 'boundary_edges_same': False}
+N4 {'edges': 3912, 'out_degree_same': True, 'in_degree_same': True, 'out_strength_same': True, 'in_strength_same': False, 'count_multiset_same': True, 'pairs_retained': 0.2254601226993865, 'self_loops': 14, 'repeated_pairs': 67, 'max_row_weight_sum': 1.000001, 'label_block_counts_same': False, 'boundary_edges_same': True}
+closeness max 1.0 strongest max 0.14727239999999997 [0.07540491]
+influence toy: lambda 0.7528995975883439 alpha 1.0 max |fresh - reused| 0.0

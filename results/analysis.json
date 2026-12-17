@@ -1,0 +1,520 @@
+{
+ "outcome_file": "outcomes/dn_outcomes.csv",
+ "units_in_table": 73,
+ "labelled_measurable_units": 55,
+ "class_counts": {
+  "all_legs": 27,
+  "front_legs": 12,
+  "wings": 7,
+  "abdomen": 6,
+  "takeoff": 2,
+  "hind_legs": 1
+ },
+ "eligible_classes": [
+  "all_legs",
+  "front_legs",
+  "wings",
+  "abdomen"
+ ],
+ "adequate": true,
+ "primary": {
+  "units": 55,
+  "classes": [
+   "all_legs",
+   "front_legs",
+   "wings",
+   "abdomen"
+  ],
+  "measured": {
+   "macro_auroc": 0.7113257286118582,
+   "ci95": [
+    0.6136018647607622,
+    0.8009420208651936
+   ],
+   "per_class": {
+    "all_legs": 0.5503,
+    "front_legs": 0.6977,
+    "wings": 0.7232,
+    "abdomen": 0.8741
+   },
+   "balanced_accuracy": 0.5119047619047619,
+   "clearly_above_chance": true
+  },
+  "chance": {
+   "observed": 0.7113257286118582,
+   "p_one_sided": 0.00019998000199980003,
+   "permutations": 10000
+  },
+  "vs_N1": {
+   "estimate": -0.011001887996800686,
+   "ci95": [
+    -0.03438499115327658,
+    0.0075867746565681255
+   ],
+   "clearly_above": false,
+   "within_margin": true,
+   "draws": 100,
+   "draws_at_or_above_measured": 97,
+   "null_min": 0.7006948289651778,
+   "null_mean": 0.7223276166086589,
+   "null_max": 0.7344389952363374
+  },
+  "vs_N2": {
+   "estimate": 0.21044543705725194,
+   "ci95": [
+    0.1127734734801543,
+    0.3004164882078477
+   ],
+   "clearly_above": true,
+   "within_margin": false,
+   "draws": 100,
+   "draws_at_or_above_measured": 0,
+   "null_min": 0.3735245390145722,
+   "null_mean": 0.5008802915546062,
+   "null_max": 0.6061367861097928
+  },
+  "vs_N3": {
+   "estimate": 0.01659031732848182,
+   "ci95": [
+    0.002358907257993662,
+    0.035166813196532025
+   ],
+   "clearly_above": false,
+   "within_margin": true,
+   "draws": 100,
+   "draws_at_or_above_measured": 0,
+   "null_min": 0.6867792982826206,
+   "null_mean": 0.6947354112833763,
+   "null_max": 0.6992869337657543
+  },
+  "vs_N4": {
+   "estimate": 0.08111153957707118,
+   "ci95": [
+    0.0112424022822954,
+    0.15600249856079382
+   ],
+   "clearly_above": true,
+   "within_margin": false,
+   "draws": 100,
+   "draws_at_or_above_measured": 0,
+   "null_min": 0.5751644650108105,
+   "null_mean": 0.630214189034787,
+   "null_max": 0.676370322030621
+  },
+  "vs_B1_hop": {
+   "estimate": 0.017368526868111522,
+   "ci95": [
+    -0.019788878891349802,
+    0.055533761469704186
+   ],
+   "clearly_above": false,
+   "within_margin": false
+  },
+  "B1_hop_alone": {
+   "macro_auroc": 0.6939572017437466,
+   "ci95": [
+    0.5825236013332982,
+    0.791832704092619
+   ],
+   "per_class": {
+    "all_legs": 0.5939,
+    "front_legs": 0.6453,
+    "wings": 0.7202,
+    "abdomen": 0.8163
+   },
+   "balanced_accuracy": 0.45866402116402116
+  },
+  "vs_B2_neuropil": {
+   "estimate": 0.0343333069661973,
+   "ci95": [
+    -0.04275157818295274,
+    0.12893421701691005
+   ],
+   "clearly_above": false,
+   "within_margin": false
+  },
+  "B2_neuropil_alone": {
+   "macro_auroc": 0.6769924216456609,
+   "ci95": [
+    0.5562354500101073,
+    0.7864660100151171
+   ],
+   "per_class": {
+    "all_legs": 0.6534,
+    "front_legs": 0.6085,
+    "wings": 0.6399,
+    "abdomen": 0.8061
+   },
+   "balanced_accuracy": 0.5248015873015873
+  },
+  "vs_B3_path": {
+   "estimate": -0.005600544481358494,
+   "ci95": [
+    -0.025971113978537096,
+    0.014428687334106774
+   ],
+   "clearly_above": false,
+   "within_margin": true
+  },
+  "B3_path_alone": {
+   "macro_auroc": 0.7169262730932167,
+   "ci95": [
+    0.614422267211148,
+    0.8108615090900702
+   ],
+   "per_class": {
+    "all_legs": 0.5701,
+    "front_legs": 0.7151,
+    "wings": 0.7083,
+    "abdomen": 0.8741
+   },
+   "balanced_accuracy": 0.5304232804232804
+  }
+ },
+ "secondary": {
+  "S2_multilabel": {
+   "classes": [
+    "all_legs",
+    "front_legs",
+    "wings",
+    "takeoff",
+    "abdomen"
+   ],
+   "macro_auroc": 0.7025538889293463,
+   "ci95": [
+    0.6158935865645055,
+    0.7911483632678505
+   ]
+  },
+  "S3_without_banc_calibration_types": {
+   "skipped": "no calibration list given"
+  },
+  "S4_high_confidence": {
+   "units": 13,
+   "classes": [
+    "all_legs",
+    "front_legs"
+   ],
+   "measured": {
+    "macro_auroc": 0.7976190476190477,
+    "ci95": [
+     0.6309523809523809,
+     0.9642857142857143
+    ],
+    "per_class": {
+     "all_legs": 0.7619,
+     "front_legs": 0.8333
+    },
+    "balanced_accuracy": 0.75
+   },
+   "vs_N1": {
+    "estimate": -0.013547619047618809,
+    "ci95": [
+     -0.09071428571428575,
+     0.06545238095238082
+    ],
+    "clearly_above": false,
+    "within_margin": false
+   },
+   "vs_N2": {
+    "estimate": 0.29559523809523813,
+    "ci95": [
+     0.13659464285714293,
+     0.43940476190476196
+    ],
+    "clearly_above": true,
+    "within_margin": false
+   },
+   "vs_N3": {
+    "estimate": -0.012928571428571511,
+    "ci95": [
+     -0.09933333333333316,
+     0.047619047619047894
+    ],
+    "clearly_above": false,
+    "within_margin": false
+   },
+   "vs_N4": {
+    "estimate": 0.052714285714285936,
+    "ci95": [
+     -0.08483809523809521,
+     0.161694642857143
+    ],
+    "clearly_above": false,
+    "within_margin": false
+   }
+  },
+  "S5_no_gal4_controlled": {
+   "units": 24,
+   "classes": [
+    "all_legs",
+    "front_legs",
+    "wings",
+    "abdomen"
+   ],
+   "measured": {
+    "macro_auroc": 0.7895993443690812,
+    "ci95": [
+     0.6207997293276899,
+     0.9211768613331113
+    ],
+    "per_class": {
+     "all_legs": 0.6573,
+     "front_legs": 0.8254,
+     "wings": 0.8125,
+     "abdomen": 0.8632
+    },
+    "balanced_accuracy": 0.6178030303030303
+   },
+   "vs_N1": {
+    "estimate": -0.007546663314755397,
+    "ci95": [
+     -0.039477196391875705,
+     0.019173992427528683
+    ],
+    "clearly_above": false,
+    "within_margin": true
+   },
+   "vs_N2": {
+    "estimate": 0.2899065468522706,
+    "ci95": [
+     0.12277488565436759,
+     0.41887823394624374
+    ],
+    "clearly_above": true,
+    "within_margin": false
+   },
+   "vs_N3": {
+    "estimate": 0.00845866706393017,
+    "ci95": [
+     -0.024733019392887984,
+     0.039255173335436426
+    ],
+    "clearly_above": false,
+    "within_margin": true
+   },
+   "vs_N4": {
+    "estimate": 0.1340439133235185,
+    "ci95": [
+     0.02916290652877821,
+     0.23719074752915215
+    ],
+    "clearly_above": true,
+    "within_margin": false
+   }
+  },
+  "S6_without_cande": {
+   "units": 48,
+   "classes": [
+    "all_legs",
+    "front_legs",
+    "wings",
+    "abdomen"
+   ],
+   "measured": {
+    "macro_auroc": 0.7216928522260051,
+    "ci95": [
+     0.6177629024177623,
+     0.812921605832804
+    ],
+    "per_class": {
+     "all_legs": 0.5739,
+     "front_legs": 0.6868,
+     "wings": 0.7213,
+     "abdomen": 0.9048
+    },
+    "balanced_accuracy": 0.5180641821946169
+   },
+   "vs_N1": {
+    "estimate": -0.010479546714966759,
+    "ci95": [
+     -0.03401672584662873,
+     0.008618450144006199
+    ],
+    "clearly_above": false,
+    "within_margin": true
+   },
+   "vs_N2": {
+    "estimate": 0.21919901844572554,
+    "ci95": [
+     0.11531234832286623,
+     0.3108337493272549
+    ],
+    "clearly_above": true,
+    "within_margin": false
+   },
+   "vs_N3": {
+    "estimate": 0.015494151382344112,
+    "ci95": [
+     -0.0002688775037185145,
+     0.035346121537827555
+    ],
+    "clearly_above": false,
+    "within_margin": true
+   },
+   "vs_N4": {
+    "estimate": 0.08904124946512615,
+    "ci95": [
+     0.01782263694983302,
+     0.1647695217392411
+    ],
+    "clearly_above": true,
+    "within_margin": false
+   }
+  },
+  "S7_grouping_B_body_parts": {
+   "units": 55,
+   "classes": [
+    "all_legs",
+    "front_legs",
+    "wings",
+    "abdomen"
+   ],
+   "measured": {
+    "macro_auroc": 0.7106110693631458,
+    "ci95": [
+     0.62015705749354,
+     0.7933302269551231
+    ],
+    "per_class": {
+     "all_legs": 0.5569,
+     "front_legs": 0.655,
+     "wings": 0.6815,
+     "abdomen": 0.949
+    },
+    "balanced_accuracy": 0.6021825396825398,
+    "clearly_above_chance": true
+   },
+   "chance": {
+    "observed": 0.7106110693631458,
+    "p_one_sided": 9.999000099990002e-05,
+    "permutations": 10000
+   },
+   "vs_N1": {
+    "estimate": -0.013206944114855124,
+    "ci95": [
+     -0.03644793527472357,
+     0.004359834708269595
+    ],
+    "clearly_above": false,
+    "within_margin": true,
+    "draws": 100,
+    "draws_at_or_above_measured": 99,
+    "null_min": 0.7045625582274254,
+    "null_mean": 0.7238180134780009,
+    "null_max": 0.7384863506125965
+   },
+   "vs_N2": {
+    "estimate": 0.20956692528432563,
+    "ci95": [
+     0.11920324406409849,
+     0.2929128588127756
+    ],
+    "clearly_above": true,
+    "within_margin": false,
+    "draws": 100,
+    "draws_at_or_above_measured": 0,
+    "null_min": 0.3691736869166271,
+    "null_mean": 0.5010441440788201,
+    "null_max": 0.6114503133294662
+   },
+   "vs_N3": {
+    "estimate": 0.007893128504631752,
+    "ci95": [
+     -0.004337544453343264,
+     0.022588873247134645
+    ],
+    "clearly_above": false,
+    "within_margin": true,
+    "draws": 100,
+    "draws_at_or_above_measured": 0,
+    "null_min": 0.6987730492713882,
+    "null_mean": 0.702717940858514,
+    "null_max": 0.707041892984584
+   },
+   "vs_N4": {
+    "estimate": 0.06559883611067163,
+    "ci95": [
+     0.000104403284246588,
+     0.14031821294813127
+    ],
+    "clearly_above": true,
+    "within_margin": false,
+    "draws": 100,
+    "draws_at_or_above_measured": 0,
+    "null_min": 0.6041521098103324,
+    "null_mean": 0.6450122332524741,
+    "null_max": 0.6857806430065566
+   },
+   "vs_B1_hop": {
+    "estimate": -0.02116649308302132,
+    "ci95": [
+     -0.06351928893327363,
+     0.018307093913146645
+    ],
+    "clearly_above": false,
+    "within_margin": false
+   },
+   "B1_hop_alone": {
+    "macro_auroc": 0.7317775624461671,
+    "ci95": [
+     0.6368835789322188,
+     0.8148106812169312
+    ],
+    "per_class": {
+     "all_legs": 0.6177,
+     "front_legs": 0.6725,
+     "wings": 0.7083,
+     "abdomen": 0.9286
+    },
+    "balanced_accuracy": 0.5535714285714285
+   },
+   "vs_B2_neuropil": {
+    "estimate": 0.033618647717484906,
+    "ci95": [
+     -0.037086894269981865,
+     0.12441719703062097
+    ],
+    "clearly_above": false,
+    "within_margin": false
+   },
+   "B2_neuropil_alone": {
+    "macro_auroc": 0.6769924216456609,
+    "ci95": [
+     0.5562354500101073,
+     0.7864660100151171
+    ],
+    "per_class": {
+     "all_legs": 0.6534,
+     "front_legs": 0.6085,
+     "wings": 0.6399,
+     "abdomen": 0.8061
+    },
+    "balanced_accuracy": 0.5248015873015873
+   },
+   "vs_B3_path": {
+    "estimate": -0.01382132310288453,
+    "ci95": [
+     -0.032356925328270746,
+     0.0036489232320835413
+    ],
+    "clearly_above": false,
+    "within_margin": true
+   },
+   "B3_path_alone": {
+    "macro_auroc": 0.7244323924660303,
+    "ci95": [
+     0.6274305692884389,
+     0.8116262658971858
+    ],
+    "per_class": {
+     "all_legs": 0.5966,
+     "front_legs": 0.6783,
+     "wings": 0.6637,
+     "abdomen": 0.9592
+    },
+    "balanced_accuracy": 0.5929232804232805
+   }
+  }
+ }
+}

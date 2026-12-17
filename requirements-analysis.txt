@@ -1,0 +1,6 @@
+# Packages for the analysis, the follow-ups and the figures on a laptop (Python 3.12).
+# The cloud run itself used the conda-forge environment that run/setup.sh builds (results/env-versions.txt).
+numpy==2.5.4
+pandas==3.0.6
+pyarrow==25.0.0
+matplotlib==3.11.2  # the figures only

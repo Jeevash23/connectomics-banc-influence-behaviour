@@ -1,0 +1,11 @@
+banc_888_proofread_influence.sqlite: OK
+banc_888_meta.feather: OK
+influence_all_to_effector_subclass.parquet: OK
+total 18707264
+-rw-rw-r-- 1 ubuntu ubuntu    57503026  banc_888_meta.feather
+-rw-rw-r-- 1 ubuntu ubuntu    57550610  banc_888_meta_dataverse.feather
+-rw-rw-r-- 1 ubuntu ubuntu   723705856  banc_888_proofread_influence.sqlite
+-rw-rw-r-- 1 ubuntu ubuntu 17146564854  banc_888_synapses_v2_enriched.parquet
+-rw-rw-r-- 1 ubuntu ubuntu  1135437860  chunk_0100.parquet
+-rw-rw-r-- 1 ubuntu ubuntu         299  expected.sha256
+-rw-rw-r-- 1 ubuntu ubuntu    35447073  influence_all_to_effector_subclass.parquet

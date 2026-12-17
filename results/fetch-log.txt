@@ -1,0 +1,5 @@
+banc_888_proofread_influence.sqlite: OK
+banc_888_meta.feather: OK
+influence_all_to_effector_subclass.parquet: OK
+banc_888_synapses_v2_enriched.parquet: OK
+FETCH-DONE

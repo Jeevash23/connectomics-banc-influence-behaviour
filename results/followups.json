@@ -1,0 +1,205 @@
+{
+ "agreement": {
+  "Braun2024": {
+   "records_in_both": 17,
+   "sealed_uncertain_left_out": 0,
+   "compared": 17,
+   "agree": 17,
+   "percent_agreement": 1.0,
+   "kappa": 1.0,
+   "disagreements": [],
+   "only_in_survey": [],
+   "only_in_sealed": []
+  },
+  "Cande2018": {
+   "records_in_both": 47,
+   "sealed_uncertain_left_out": 9,
+   "compared": 38,
+   "agree": 38,
+   "percent_agreement": 1.0,
+   "kappa": 1.0,
+   "disagreements": [],
+   "only_in_survey": [],
+   "only_in_sealed": []
+  },
+  "pooled": {
+   "compared": 55,
+   "agree": 55,
+   "percent_agreement": 1.0,
+   "kappa": 1.0
+  }
+ },
+ "headless": {
+  "persisted": {
+   "units": 5,
+   "correct": 3,
+   "detail": [
+    {
+     "unit": "DNg11",
+     "primary_class": "front_legs",
+     "top_class": "all_legs",
+     "correct": false
+    },
+    {
+     "unit": "DNg14",
+     "primary_class": "abdomen",
+     "top_class": "all_legs",
+     "correct": false
+    },
+    {
+     "unit": "MDN",
+     "primary_class": "all_legs",
+     "top_class": "all_legs",
+     "correct": true
+    },
+    {
+     "unit": "Mute",
+     "primary_class": "abdomen",
+     "top_class": "abdomen",
+     "correct": true
+    },
+    {
+     "unit": "oviDN",
+     "primary_class": "abdomen",
+     "top_class": "abdomen",
+     "correct": true
+    }
+   ]
+  },
+  "lost": {
+   "units": 7,
+   "correct": 4,
+   "detail": [
+    {
+     "unit": "aDN1",
+     "primary_class": "front_legs",
+     "top_class": "front_legs",
+     "correct": true
+    },
+    {
+     "unit": "aDN2",
+     "primary_class": "front_legs",
+     "top_class": "front_legs",
+     "correct": true
+    },
+    {
+     "unit": "DNa01",
+     "primary_class": "all_legs",
+     "top_class": "all_legs",
+     "correct": true
+    },
+    {
+     "unit": "DNa02",
+     "primary_class": "all_legs",
+     "top_class": "all_legs",
+     "correct": true
+    },
+    {
+     "unit": "DNb02",
+     "primary_class": "all_legs",
+     "top_class": "wings",
+     "correct": false
+    },
+    {
+     "unit": "DNp09",
+     "primary_class": "all_legs",
+     "top_class": "wings",
+     "correct": false
+    },
+    {
+     "unit": "DNp42",
+     "primary_class": "all_legs",
+     "top_class": "wings",
+     "correct": false
+    }
+   ]
+  }
+ },
+ "s3_composition": {
+  "calibration_types": 63,
+  "kept": {
+   "units": 20,
+   "by_class": {
+    "all_legs": 13,
+    "front_legs": 4,
+    "hind_legs": 1,
+    "wings": 2
+   },
+   "citing_cande": 18,
+   "cande_only": 6,
+   "high_confidence": 2,
+   "units_list": [
+    "DNa05",
+    "DNa07",
+    "DNa08",
+    "DNb03",
+    "DNc02",
+    "DNg01",
+    "DNg03",
+    "DNg09",
+    "DNg10",
+    "DNg11",
+    "DNg16",
+    "DNg17",
+    "DNp05",
+    "DNp16",
+    "DNp18",
+    "DNp26",
+    "DNp28",
+    "DNp29",
+    "DNp60",
+    "DNpe050"
+   ]
+  },
+  "removed": {
+   "units": 35,
+   "by_class": {
+    "front_legs": 8,
+    "abdomen": 6,
+    "all_legs": 14,
+    "wings": 5,
+    "takeoff": 2
+   },
+   "citing_cande": 20,
+   "cande_only": 1,
+   "high_confidence": 16,
+   "units_list": [
+    "DNa01",
+    "DNa02",
+    "DNb01",
+    "DNb02",
+    "DNb05",
+    "DNb06",
+    "DNg02",
+    "DNg07",
+    "DNg100",
+    "DNg12",
+    "DNg13",
+    "DNg14",
+    "DNg26",
+    "DNg79",
+    "DNg97",
+    "DNp01",
+    "DNp02",
+    "DNp03",
+    "DNp04",
+    "DNp07",
+    "DNp09",
+    "DNp10",
+    "DNp11",
+    "DNp13",
+    "DNp15",
+    "DNp20",
+    "DNp42",
+    "DNp47",
+    "MDN",
+    "Mute",
+    "aDN1",
+    "aDN2",
+    "aSP22",
+    "oviDN",
+    "vpoDN"
+   ]
+  }
+ }
+}

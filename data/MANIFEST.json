@@ -1,0 +1,56 @@
+{
+ "note": "Third-party inputs of the study. They are not redistributed in this repository. The SHA-256 values are those pinned in run/fetch.sh and run/setup.sh, which the frozen run checked before it started. tools/fetch_inputs.py downloads them and checks each digest. Availability was last checked on 16 December 2026.",
+ "files": {
+  "banc_888_proofread_influence.sqlite": {
+   "what": "BANC v888 wiring used for influence (the v2 edgelist restricted to proofread neurons)",
+   "bytes": 723705856,
+   "sha256": "9fd03b11d6e2388cff3dce66ebae0731c227c2a0c9675de9ca94ecf44f062ba0",
+   "urls": ["https://storage.googleapis.com/lee-lab_brain-and-nerve-cord-fly-connectome/compiled_data/banc_888/banc_888_proofread_influence.sqlite"],
+   "licence": "CC BY 4.0",
+   "credit": "Bates et al. 2026, Nature, doi:10.1038/s41586-026-10735-w, and the BANC v888 deposit, doi:10.7910/DVN/7WTH1N",
+   "needed_for": "recomputing influence (run/run_all.sh, code/run_primary.py)",
+   "status_2026_12_16": "available, same size and date as when the study ran"
+  },
+  "banc_888_meta.feather": {
+   "what": "BANC v888 neuron metadata, the bucket copy of 21 August 2026",
+   "bytes": 57503026,
+   "sha256": "86ccf5df0c67419f8c5f43e93a7ed38d23a080e9f7fde26737290252f3780098",
+   "urls": ["https://storage.googleapis.com/lee-lab_brain-and-nerve-cord-fly-connectome/compiled_data/banc_888/banc_888_meta.feather"],
+   "licence": "CC BY 4.0",
+   "credit": "Bates et al. 2026, Nature, doi:10.1038/s41586-026-10735-w, and the BANC v888 deposit, doi:10.7910/DVN/7WTH1N",
+   "needed_for": "recomputing influence and the null wirings (cell types, flow and effector annotations)",
+   "status_2026_12_16": "NOT AVAILABLE. The file at this address was replaced on 11 November 2026 (now 57,550,730 bytes), and no Dataverse version holds the copy the study used. The fetch stops at its digest check"
+  },
+  "influence_all_to_effector_subclass.parquet": {
+   "what": "BANC's published influence of every neuron onto each effector sub-class",
+   "bytes": 35447073,
+   "sha256": "db8ead02840ae484651db6bf788ef47c50954b57015724c88928b652649eac2f",
+   "urls": ["https://storage.googleapis.com/lee-lab_brain-and-nerve-cord-fly-connectome/compiled_data/banc_888/influence/influence_all_to_effector_subclass.parquet",
+            "https://dataverse.harvard.edu/api/access/datafile/13916475"],
+   "licence": "CC BY 4.0",
+   "credit": "Bates et al. 2026, Nature, doi:10.1038/s41586-026-10735-w, and the BANC v888 deposit, doi:10.7910/DVN/7WTH1N",
+   "needed_for": "the primary predictor and gate G2 (code/run_primary.py). results/predictors/published.parquet holds the rows of the 1,318 descending neurons",
+   "status_2026_12_16": "available"
+  },
+  "banc_888_synapses_v2_enriched.parquet": {
+   "what": "BANC v888 synapse table, used only for the output-neuropil baseline B2",
+   "bytes": 17146564854,
+   "sha256": "e75d1430089a55ef0e2eb40ba88803d0ddc59175c98af03ba78ef58d26832092",
+   "urls": ["https://storage.googleapis.com/lee-lab_brain-and-nerve-cord-fly-connectome/compiled_data/banc_888/banc_888_synapses_v2_enriched.parquet"],
+   "licence": "CC BY 4.0",
+   "credit": "Bates et al. 2026, Nature, doi:10.1038/s41586-026-10735-w, and the BANC v888 deposit, doi:10.7910/DVN/7WTH1N",
+   "needed_for": "baseline B2 only (code/run_primary.py)",
+   "status_2026_12_16": "available, same size and date as when the study ran"
+  },
+  "ConnectomeInfluenceCalculator-v0.4.zip": {
+   "what": "The influence calculator released by the BANC authors, version 0.4",
+   "bytes": 68252,
+   "sha256": "0c41b8170a583ffe0e045ef4bd71d7e898e08c6744f0883b05930c2e9e9bbcbc",
+   "urls": ["https://zenodo.org/api/records/17693838/files/DrugowitschLab/ConnectomeInfluenceCalculator-v0.4.zip/content"],
+   "licence": "BSD-3-Clause",
+   "credit": "Ajabi, Bates and Drugowitsch, Connectome Influence Calculator v0.4, Zenodo, doi:10.5281/zenodo.17693838",
+   "needed_for": "computing influence (code/influence.py), installed by run/setup.sh",
+   "status_2026_12_16": "available"
+  }
+ }
+}

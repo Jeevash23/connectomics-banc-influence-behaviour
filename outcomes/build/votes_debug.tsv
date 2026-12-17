@@ -1,0 +1,73 @@
+aDN1	front_legs	front_legs		False	Braun2024[restricted]=front_legs; Hampel2015[free]=front_legs
+aDN2	front_legs	front_legs		False	Braun2024[restricted]=front_legs; Hampel2015[free]=front_legs
+aSP22	abdomen	abdomen		False	McKellar2019[restricted]=abdomen
+DNa01	all_legs	all_legs		False	Braun2024[restricted]=all_legs; Cande2018[free]=all_legs
+DNa02	all_legs	all_legs		False	Braun2024[restricted]=all_legs; Cande2018[free]=all_legs; Yang2024[restricted]=all_legs
+DNa05	all_legs	all_legs		True	Cande2018[free]=all_legs; Namiki2022[restricted]=none
+DNa07	all_legs	all_legs		True	Cande2018[free]=all_legs; Namiki2022[restricted]=wings
+DNa08	all_legs	all_legs		True	Cande2018[free]=all_legs; Namiki2022[restricted]=none
+DNae014	excluded	wings	no_banc_match	False	Ros2024[restricted]=wings; Buchsbaum2025[free]=wings
+DNb01	wings	wings		True	Braun2024[restricted]=none; Cande2018[free]=still; Namiki2022[restricted]=none; Ros2024[restricted]=wings
+DNb02	all_legs	all_legs		False	Braun2024[restricted]=all_legs; Cande2018[free]=all_legs
+DNb03	all_legs	all_legs		True	Cande2018[free]=all_legs; Namiki2022[restricted]=none
+DNb05	all_legs	all_legs		True	Cande2018[free]=all_legs; Liessem2025[restricted]=none
+DNb06	all_legs	all_legs		True	Cande2018[free]=all_legs; Namiki2022[restricted]=none
+DNc02	all_legs	all_legs		False	Cande2018[free]=all_legs
+DNd02	excluded		uncertain_only	False	
+DNg01	front_legs	front_legs		False	Cande2018[free]=front_legs
+DNg02	wings	wings		False	Cande2018[free]=wings(from wing_abdomen); Namiki2022[restricted]=wings
+DNg03	all_legs	all_legs		False	Cande2018[free]=all_legs
+DNg07	wings	wings		False	Namiki2022[restricted]=wings
+DNg09	all_legs	all_legs		True	Cande2018[free]=all_legs; Namiki2022[restricted]=none
+DNg10	front_legs	front_legs		False	Cande2018[free]=front_legs
+DNg100	all_legs	all_legs		False	Sapkal2026[restricted]=all_legs
+DNg11	front_legs	front_legs		False	Braun2024[restricted]=front_legs; Cande2018[free]=wing_abdomen; Guo2022[free]=front_legs
+DNg12	front_legs	front_legs		True	Cande2018[free]=front_legs; Namiki2022[restricted]=none; Guo2022[free]=front_legs; Guo2022[restricted]=front_legs
+DNg13	front_legs	front_legs		True	Cande2018[free]=front_legs; Yang2024[restricted]=all_legs
+DNg14	abdomen	abdomen		True	Braun2024[restricted]=abdomen; Namiki2022[restricted]=none
+DNg15	excluded		no_included_class	False	Namiki2022[restricted]=none
+DNg16	all_legs	all_legs		True	Braun2024[restricted]=none; Cande2018[free]=all_legs; Sapkal2026[restricted]=none
+DNg17	front_legs	front_legs		True	Cande2018[free]=front_legs; Namiki2022[restricted]=wings
+DNg25	excluded	all_legs	no_banc_match	False	Cande2018[free]=all_legs
+DNg26	front_legs	front_legs		True	Cande2018[free]=front_legs; Namiki2022[restricted]=none
+DNg27	excluded		uncertain_only	False	
+DNg28	excluded		no_included_class;no_banc_match	False	Namiki2022[restricted]=none
+DNg29	excluded		no_included_class	False	Namiki2022[restricted]=none
+DNg30	excluded		ambiguous	False	Braun2024[restricted]=none; Cande2018[free]=wing_abdomen
+DNg55	excluded		no_included_class	False	Sapkal2026[restricted]=none
+DNg75	excluded		no_included_class	False	Sapkal2026[restricted]=none
+DNg79	all_legs	all_legs		False	Liessem2025[restricted]=all_legs
+DNg97	all_legs	all_legs		False	Sapkal2026[restricted]=all_legs
+DNp01	takeoff	takeoff		True	Cande2018[free]=all_legs; Gaitanidis2025[free]=takeoff; Lima2005[free]=takeoff; vonReyn2014[free]=takeoff; vonReyn2014[restricted]=ambiguous
+DNp02	all_legs	all_legs		True	Cande2018[free]=still; Namiki2022[restricted]=none; Dombrovski2023[free]=all_legs
+DNp03	wings	wings		False	Croke2025[restricted]=wings; Croke2025[free]=wings; Buchsbaum2025[free]=wings
+DNp04	takeoff	takeoff		True	Cande2018[free]=all_legs; Dombrovski2023[free]=takeoff
+DNp05	all_legs	all_legs		False	Cande2018[free]=all_legs
+DNp06	excluded		uncertain_only	False	
+DNp07	front_legs	front_legs		True	Cande2018[free]=front_legs; Ache2019[restricted]=all_legs; Liessem2025[restricted]=all_legs
+DNp09	all_legs	all_legs		True	Braun2024[restricted]=all_legs; Cande2018[free]=still; Namiki2022[restricted]=none; Sapkal2024[free]=all_legs; Bidaye2020[free]=all_legs; Zacarias2018[free]=still
+DNp10	wings	wings		True	Cande2018[free]=wings; Ache2019[restricted]=all_legs; Liessem2025[restricted]=all_legs; Liessem2025[free]=wings
+DNp11	all_legs	all_legs		False	Dombrovski2023[free]=all_legs
+DNp13	abdomen	abdomen		False	Wang2020b[restricted]=abdomen; Wang2020b[free]=abdomen
+DNp15	front_legs	front_legs		True	Cande2018[free]=front_legs; Namiki2022[restricted]=none
+DNp16	all_legs	all_legs		True	Cande2018[free]=all_legs; Namiki2022[restricted]=none
+DNp17	excluded		uncertain_only	False	
+DNp18	all_legs	all_legs		True	Cande2018[free]=all_legs; Namiki2022[restricted]=none
+DNp20	front_legs	front_legs		False	Cande2018[free]=front_legs
+DNp24	excluded		no_included_class	False	Braun2024[restricted]=none
+DNp25	excluded		no_included_class	False	Namiki2022[restricted]=none
+DNp26	all_legs	all_legs		False	Cande2018[free]=all_legs
+DNp27	excluded		uncertain_only	False	
+DNp28	all_legs	all_legs		True	Namiki2022[restricted]=none; Steinfath2025[free]=all_legs
+DNp29	hind_legs	hind_legs		False	Cande2018[free]=hind_legs
+DNp42	all_legs	all_legs		False	Braun2024[restricted]=all_legs; Huoviala2020[free]=all_legs
+DNp47	all_legs	all_legs		False	Liessem2025[restricted]=all_legs
+DNp60	wings	wings		False	Cao2026[free]=wings
+DNpe050	wings	wings		False	Cao2026[free]=wings
+MDN	all_legs	all_legs		False	Braun2024[restricted]=all_legs; Dallmann2026[free]=all_legs; Sapkal2026[restricted]=all_legs; Feng2020[restricted]=all_legs; Feng2020[free]=all_legs; Sen2017[free]=all_legs
+Mute	abdomen	abdomen		False	Braun2024[restricted]=abdomen
+oviDN	abdomen	abdomen		False	Braun2024[restricted]=abdomen; Wang2020[free]=abdomen
+pIP10	excluded	wings	no_banc_match	False	Cande2018[free]=wings(from wing_abdomen); Steinfath2025[free]=wings; Shiozaki2024[free]=wings; Shiozaki2024[restricted]=wings; Roemschied2023[free]=wings; Roemschied2023[restricted]=wings
+pMP2	excluded	wings	no_banc_match	False	Steinfath2025[free]=wings
+vpoDN	abdomen	abdomen		False	Wang2021[free]=abdomen
+Web	excluded		no_included_class	False	Braun2024[restricted]=none

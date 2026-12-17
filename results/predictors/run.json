@@ -1,0 +1,26 @@
+{
+ "started": "2026-10-18T15:03:51+0000",
+ "args": {
+  "data": "<cloud-home>/data",
+  "meta": "banc_888_meta.feather",
+  "out": "results/predictors",
+  "draws": 100,
+  "first": 0,
+  "workers": 32,
+  "test": false
+ },
+ "seeds": 1318,
+ "measured": {
+  "lambda_max": 1.0000000000055629,
+  "alpha": 0.9899999999944927,
+  "n_neurons": 138215
+ },
+ "gate_G2": {
+  "max_abs_diff_adjusted": 1.715605435492762e-11,
+  "tolerance": 1e-06,
+  "passed": true
+ },
+ "baselines_done": "15:06:00",
+ "gate_G3_failed_draws": [],
+ "finished": "2026-10-18T15:22:17+0000"
+}

@@ -1,0 +1,9 @@
+52db9ddd2976f231f992ab151f81256a0e83d479cab4911f674bbfdc277c2bfc  <scratch>/stage/p5/code/baselines.py
+51b698b6cff4f6517d3b962bc7d1aa7e86abea8458b97133ae98901e7662279a  <scratch>/stage/p5/code/nulls.py
+ad8bc0e492d5313ca685b504838d038dbd50f7190f02dc26ab0c2d27bf0a03c6  <scratch>/stage/p5/code/influence.py
+d0aca2d3b61739b23c6e6e3b28aafb018edd3d7685797c1ea70237fd7d4fa680  <scratch>/stage/p5/code/banc.py
+a885afd5ace1252e33ddb34aacf0e98cf3782d094f54f74575f7bf27fba1f166  <scratch>/stage/p5/pilot/box/setup.sh
+5c462dc1f7e5e514bbc037e12314694c7d77ffa368888521026a751b432c8845  <scratch>/stage/p5/pilot/box/run_pilot.sh
+7cc31a779713270f4aa39e571b7b3f27a40b20b56398336c95e525840df50df6  <scratch>/stage/p5/pilot/box/toy_test.py
+7682490fc9d09a24f0ec60241cf02f95b954fa48ff99ec99d050656add397b4f  <scratch>/stage/p5/pilot/box/fetch.sh
+b266039afabddd4de4528fd1c8344170e637d7de86560d467adf088d3f5e309c  <scratch>/stage/p5/pilot/box/pilot.py

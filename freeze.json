@@ -1,0 +1,23 @@
+{
+ "frozen": "2026-10-18T17:57:56+0530",
+ "note": "Frozen after the author approved the protocol as drafted (18 Oct 2026, 17:57). No outcome had been extracted and no influence of any descending neuron had been computed. The pilot and the end-to-end check used non-descending seeds and draw numbers 9000 and above only.",
+ "files": {
+  "PROTOCOL.md": "da123da717b50c3bd5ee890be2543c0840a2092188ebe2d835e732c202c50e04",
+  "NOVELTY.md": "3170690b53f809546940a2d0674c42b5bf506558e3654233b898d0ecb84b7bc5",
+  "outcomes/EXTRACTION.md": "eaa2f2d40bf6b24221709cdf6d1163a0805287e38d7e3a9895abcf19524d7be3",
+  "outcomes/banc_dn_types.csv": "0f3f77a85c8caef71b6ee15c317206c5e312afc1995ec500d5837bd292a2ccf7",
+  "code/analyse.py": "f301d3ce6eca902da2dbe24cf8de3574ba6fe034a751850dd25ef38fbcbafd0f",
+  "code/banc.py": "d0aca2d3b61739b23c6e6e3b28aafb018edd3d7685797c1ea70237fd7d4fa680",
+  "code/baselines.py": "52db9ddd2976f231f992ab151f81256a0e83d479cab4911f674bbfdc277c2bfc",
+  "code/influence.py": "ad8bc0e492d5313ca685b504838d038dbd50f7190f02dc26ab0c2d27bf0a03c6",
+  "code/metrics.py": "598d476ef07f416a6cb77da94a38ed45b865645404cc52aab0947b525811bc85",
+  "code/nulls.py": "51b698b6cff4f6517d3b962bc7d1aa7e86abea8458b97133ae98901e7662279a",
+  "code/predict.py": "e58ec6fd9ad61ce9179855e43f26835bf16b06e2d96b24f9c154ba64a7d07140",
+  "code/run_primary.py": "0a780a714810a49471b389372aa0a1d7b4d7c9807655f6bbf6d40c6ba1fe6b46",
+  "run/fetch.sh": "d3f01cbd194338b2bc6eddfe57b4aee75007faa17aff1de059260888ab7aec7f",
+  "run/freeze.py": "1489fcf058d3300714b19742ce0f359496096311957d68bd86b9c7db0983a908",
+  "run/run_all.sh": "00b199c3692872f3d6f94e2707bbb7cc3eb30c070e86f434f23bde34b2e81faa",
+  "run/setup.sh": "563e8d82c77c6d891c112661f63ba3f58a42250a8a3e873a3c62d8071ecd8386",
+  "run/synthetic_outcomes.py": "f43af760fc7e75dcc24968227b2fd76eba8b99f21b8e38a21e9ae701c52f4426"
+ }
+}

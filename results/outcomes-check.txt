@@ -1,0 +1,3 @@
+lines.csv: OK
+dn_outcomes.csv: OK
+EXTRACTION-LOG.md: OK

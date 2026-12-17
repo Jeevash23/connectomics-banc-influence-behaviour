@@ -1,0 +1,8 @@
+# The release attachment unpacks the kept per-draw profile files here
+results/predictors/nulls/*.parquet
+# Outputs of a local rerun and downloaded third-party inputs
+rerun/
+data/raw/
+__pycache__/
+*.pyc
+.venv/

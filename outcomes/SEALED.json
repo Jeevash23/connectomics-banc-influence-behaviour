@@ -1,0 +1,52 @@
+{
+  "sealed_at": "2026-10-18T19:49:58+05:30",
+  "sealed_by": "P5 blind outcome extractor (separate session; no wiring or influence data seen)",
+  "files_sha256": {
+    "lines.csv": "7ff11b83c3c932213a6d3a3ac925836f19d781be488ab0115de4c404204438c0",
+    "dn_outcomes.csv": "3dd53765737a759a9b0105bf8de49feaf3186a61780e275359c689f95d1ae45e",
+    "EXTRACTION-LOG.md": "23cedd08c473ee7e541988778552ef50e72914bf852eb82a2557954b305a95dd"
+  },
+  "build_files_sha256": {
+    "build.py": "605b7ca8560cbd99b4c2d7869f5984e53b82da198b224e2d90cbb8c6c7e85243",
+    "count_red.py": "bffd1d90af9f94b758a54e29300f270d93193fa6a520b4c5a476d2c3a690652c",
+    "matching.py": "6122d42da901ac1b7645a546c24df4010551e3836cad3d15ff4154745f1ba38b",
+    "records_agents.py": "d7c2fe449b0e19aa1b92e05c857ff24e84fdf38b41f925870b55dc8de7a0f915",
+    "records_mine.py": "2572ffd238b1a967175dbf61d0c5ec556efd35f7fb3c9ff004faebc640f37729",
+    "votes_debug.tsv": "a4994de55518bfbfd6773e1ad63cf3869660230dd54183eecd3a714500254a6a"
+  },
+  "note": "Section 7 seal covers lines.csv, dn_outcomes.csv and EXTRACTION-LOG.md (SEALED.sha256). build/ holds the records and scripts that produced the two tables.",
+  "n_records_lines_csv": 255,
+  "n_sources": 35,
+  "n_units": 73,
+  "primary_class_counts": {
+    "all_legs": 27,
+    "front_legs": 12,
+    "hind_legs": 1,
+    "wings": 7,
+    "takeoff": 2,
+    "abdomen": 6,
+    "neck": 0
+  },
+  "n_measurable_units": 55,
+  "n_excluded_units": 18,
+  "exclusion_reasons": {
+    "ambiguous": 1,
+    "no_banc_match": 4,
+    "no_included_class": 7,
+    "no_included_class;no_banc_match": 1,
+    "uncertain_only": 5
+  },
+  "n_high_confidence": 18,
+  "n_conflict_among_measurable": 24,
+  "gate_G4": {
+    "rule": ">=20 measurable labelled units and >=3 classes with >=3 units each",
+    "measurable_units": 55,
+    "classes_with_3plus": [
+      "all_legs",
+      "front_legs",
+      "wings",
+      "abdomen"
+    ],
+    "met": true
+  }
+}

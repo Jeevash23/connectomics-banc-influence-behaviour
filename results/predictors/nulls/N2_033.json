@@ -1,0 +1,22 @@
+{
+ "family": "N2",
+ "draw": 33,
+ "lambda_max": 0.5617303079064984,
+ "alpha": 1.0,
+ "n_neurons": 138215,
+ "check": {
+  "edges": 1679101,
+  "out_degree_same": true,
+  "in_degree_same": true,
+  "out_strength_same": true,
+  "in_strength_same": false,
+  "count_multiset_same": true,
+  "pairs_retained": 0.002265498025431466,
+  "self_loops": 44,
+  "repeated_pairs": 2173,
+  "max_row_weight_sum": 1.0,
+  "label_block_counts_same": false,
+  "boundary_edges_same": false
+ },
+ "seconds": 70.3
+}

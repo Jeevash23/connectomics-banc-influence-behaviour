@@ -1,0 +1,931 @@
+{
+ "seconds": {
+  "load_sqlite_thresholded": 8.16,
+  "measured_build_W_and_lambda": 2.48,
+  "package_calculate_influence_one_seed": 0.43,
+  "baseline_graph_build": 1.25,
+  "synapses_read_neuropil_column": 5.43,
+  "synapses_read_pre_column": 7.53
+ },
+ "wiring": {
+  "edges_count_ge5": 1679101,
+  "neurons_with_input_total": 143685,
+  "neurons_in_W": 138215,
+  "norm_equals_rounded_count_over_post_count": 0.999820141849716,
+  "norm_max_abs_diff": 1.0000000000001327e-06
+ },
+ "meta_bucket": {
+  "rows": 188508,
+  "W_ids_in_banc_888_id": 1.0,
+  "W_ids_in_root_id": 0.9433708352928408,
+  "super_class_in_W": {
+   "optic_lobe_intrinsic": 64671,
+   "central_brain_intrinsic": 27902,
+   "sensory": 13444,
+   "ventral_nerve_cord_intrinsic": 12791,
+   "NA": 8062,
+   "visual_projection": 6334,
+   "ascending": 1839,
+   "descending": 1306,
+   "motor": 802,
+   "sensory_ascending": 503,
+   "visual_centrifugal": 339,
+   "visceral_circulatory": 205,
+   "sensory_descending": 12,
+   "ascending_visceral_circulatory": 5
+  },
+  "flow_in_W": {
+   "intrinsic": 115294,
+   "afferent": 13954,
+   "NA": 7953,
+   "efferent": 1014
+  },
+  "label_level_in_W": {
+   "cell_type": 104891,
+   "super_class": 25311,
+   "unlabelled": 7996,
+   "cell_class": 16,
+   "cell_sub_class": 1
+  },
+  "effector_subclasses": {
+   "ab-PDF": [
+    10,
+    10
+   ],
+   "abd_Dsx_OA": [
+    17,
+    17
+   ],
+   "abdomen_neurosecretory_cell": [
+    90,
+    90
+   ],
+   "abdomen_strand_neuron": [
+    2,
+    2
+   ],
+   "corpus_allatum_neurosecretory_cell": [
+    6,
+    6
+   ],
+   "digestive_tract_neurosecretory_cell": [
+    15,
+    14
+   ],
+   "front_leg_motor_neuron": [
+    139,
+    138
+   ],
+   "front_leg_neurosecretory_cell": [
+    2,
+    2
+   ],
+   "haltere_power_neuron": [
+    6,
+    6
+   ],
+   "haltere_steering_neuron": [
+    15,
+    15
+   ],
+   "hind_leg_motor_neuron": [
+    128,
+    128
+   ],
+   "hind_leg_neurosecretory_cell": [
+    2,
+    2
+   ],
+   "middle_leg_motor_neuron": [
+    126,
+    126
+   ],
+   "middle_leg_neurosecretory_cell": [
+    1,
+    1
+   ],
+   "neck_neurosecretory_cell": [
+    1,
+    1
+   ],
+   "neck_pitch_motor_neuron": [
+    8,
+    8
+   ],
+   "neck_roll_motor_neuron": [
+    12,
+    12
+   ],
+   "neck_roll_pitch_motor_neuron": [
+    2,
+    2
+   ],
+   "neck_yaw_motor_neuron": [
+    14,
+    14
+   ],
+   "neurohemal_complex_neurosecretory_cell": [
+    6,
+    6
+   ],
+   "prothorax_neurosecretory_cell": [
+    4,
+    4
+   ],
+   "retrocerebral_complex_neurosecretory_cell": [
+    55,
+    42
+   ],
+   "wing_neurosecretory_cell": [
+    12,
+    12
+   ],
+   "wing_peripheral_intrinsic_neuron": [
+    2,
+    2
+   ],
+   "wing_power_motor_neuron": [
+    24,
+    24
+   ],
+   "wing_steering_motor_neuron": [
+    24,
+    24
+   ],
+   "wing_tension_motor_neuron": [
+    12,
+    12
+   ]
+  },
+  "efferent_without_sub_class": 298,
+  "efferent_body_part_effector_counts": {
+   "abdomen": 260,
+   "front_leg": 141,
+   "hind_leg": 128,
+   "middle_leg": 127,
+   "wing": 76,
+   "retrocerebral_complex": 55,
+   "neck": 50,
+   "proboscis": 35,
+   "haltere": 27,
+   "pharynx": 26,
+   "spiracle": 18,
+   "digestive_tract": 15,
+   "reproductive_tract": 12,
+   "ureter": 12,
+   "antenna, scape": 8,
+   "crop": 7,
+   "uterus": 6,
+   "corpus_allatum": 6,
+   "neurohemal_complex": 6,
+   "NA": 4,
+   "prothorax": 4,
+   "eye": 4,
+   "unknown": 2,
+   "salivary_gland": 2,
+   "antenna": 2
+  },
+  "descending_neurons": 1329,
+  "descending_neurons_in_W": 1318,
+  "descending_types": 478,
+  "descending_untyped": 0
+ },
+ "meta_dataverse": {
+  "rows": 188508,
+  "W_ids_in_banc_888_id": 1.0,
+  "W_ids_in_root_id": 0.9433708352928408,
+  "super_class_in_W": {
+   "optic_lobe_intrinsic": 64671,
+   "central_brain_intrinsic": 27902,
+   "sensory": 13444,
+   "ventral_nerve_cord_intrinsic": 12791,
+   "NA": 8062,
+   "visual_projection": 6334,
+   "ascending": 1839,
+   "descending": 1306,
+   "motor": 802,
+   "sensory_ascending": 503,
+   "visual_centrifugal": 339,
+   "visceral_circulatory": 205,
+   "sensory_descending": 12,
+   "ascending_visceral_circulatory": 5
+  },
+  "flow_in_W": {
+   "intrinsic": 115294,
+   "afferent": 13954,
+   "NA": 7953,
+   "efferent": 1014
+  },
+  "label_level_in_W": {
+   "cell_type": 104891,
+   "super_class": 25311,
+   "unlabelled": 7996,
+   "cell_class": 16,
+   "cell_sub_class": 1
+  },
+  "effector_subclasses": {
+   "ab-PDF": [
+    10,
+    10
+   ],
+   "abd_Dsx_OA": [
+    17,
+    17
+   ],
+   "abdomen_neurosecretory_cell": [
+    90,
+    90
+   ],
+   "abdomen_strand_neuron": [
+    2,
+    2
+   ],
+   "corpus_allatum_neurosecretory_cell": [
+    6,
+    6
+   ],
+   "digestive_tract_neurosecretory_cell": [
+    15,
+    14
+   ],
+   "front_leg_motor_neuron": [
+    139,
+    138
+   ],
+   "front_leg_neurosecretory_cell": [
+    2,
+    2
+   ],
+   "haltere_power_neuron": [
+    6,
+    6
+   ],
+   "haltere_steering_neuron": [
+    15,
+    15
+   ],
+   "hind_leg_motor_neuron": [
+    128,
+    128
+   ],
+   "hind_leg_neurosecretory_cell": [
+    2,
+    2
+   ],
+   "middle_leg_motor_neuron": [
+    126,
+    126
+   ],
+   "middle_leg_neurosecretory_cell": [
+    1,
+    1
+   ],
+   "neck_neurosecretory_cell": [
+    1,
+    1
+   ],
+   "neck_pitch_motor_neuron": [
+    8,
+    8
+   ],
+   "neck_roll_motor_neuron": [
+    12,
+    12
+   ],
+   "neck_roll_pitch_motor_neuron": [
+    2,
+    2
+   ],
+   "neck_yaw_motor_neuron": [
+    14,
+    14
+   ],
+   "neurohemal_complex_neurosecretory_cell": [
+    6,
+    6
+   ],
+   "prothorax_neurosecretory_cell": [
+    4,
+    4
+   ],
+   "retrocerebral_complex_neurosecretory_cell": [
+    55,
+    42
+   ],
+   "wing_neurosecretory_cell": [
+    12,
+    12
+   ],
+   "wing_peripheral_intrinsic_neuron": [
+    2,
+    2
+   ],
+   "wing_power_motor_neuron": [
+    24,
+    24
+   ],
+   "wing_steering_motor_neuron": [
+    24,
+    24
+   ],
+   "wing_tension_motor_neuron": [
+    12,
+    12
+   ]
+  },
+  "efferent_without_sub_class": 298,
+  "efferent_body_part_effector_counts": {
+   "abdomen": 260,
+   "front_leg": 141,
+   "hind_leg": 128,
+   "middle_leg": 127,
+   "wing": 76,
+   "retrocerebral_complex": 55,
+   "neck": 50,
+   "proboscis": 35,
+   "haltere": 27,
+   "pharynx": 26,
+   "thoracic_abdominal": 18,
+   "digestive_tract": 15,
+   "reproductive_tract": 12,
+   "ureter": 12,
+   "antenna, scape": 8,
+   "crop": 7,
+   "uterus": 6,
+   "corpus_allatum": 6,
+   "neurohemal_complex": 6,
+   "NA": 4,
+   "prothorax": 4,
+   "eye": 4,
+   "unknown": 2,
+   "salivary_gland": 2,
+   "antenna": 2
+  },
+  "descending_neurons": 1329,
+  "descending_neurons_in_W": 1318,
+  "descending_types": 478,
+  "descending_untyped": 0
+ },
+ "measured": {
+  "n_neurons": 138215,
+  "lambda_max": 1.0000000000055629,
+  "alpha": 0.9899999999944927
+ },
+ "repro_seeds": {
+  "chunk": "chunk_0100.parquet",
+  "chunk_upstream_ids": 500,
+  "non_descending_in_W": 498,
+  "chosen": [
+   "720575941459786963",
+   "720575941586457822",
+   "720575941414796316",
+   "720575941612855827",
+   "720575941624131068",
+   "720575941564186466",
+   "720575941505773185",
+   "720575941499230177",
+   "720575941574877704",
+   "720575941448176477",
+   "720575941578377973",
+   "720575941569762974",
+   "720575941616531157",
+   "720575941408378671",
+   "720575941523867211",
+   "720575941413792028",
+   "720575941612946921",
+   "720575941432366473",
+   "720575941599510428",
+   "720575941519454574",
+   "720575941393995414",
+   "720575941482345213",
+   "720575941564903734",
+   "720575941524870500",
+   "720575941546943668",
+   "720575941645599826",
+   "720575941557539236",
+   "720575941660927568",
+   "720575941459684036",
+   "720575941670106279"
+  ]
+ },
+ "fresh_vs_reused_max_abs_diff_adjusted": 0.0,
+ "fresh_vs_reused_max_rel_diff_raw": 0.0,
+ "published_effector_subclasses": [
+  "ab-PDF",
+  "abd_Dsx_OA",
+  "abdomen_neurosecretory_cell",
+  "abdomen_strand_neuron",
+  "corpus_allatum_neurosecretory_cell",
+  "digestive_tract_neurosecretory_cell",
+  "front_leg_motor_neuron",
+  "front_leg_neurosecretory_cell",
+  "haltere_power_neuron",
+  "haltere_steering_neuron",
+  "hind_leg_motor_neuron",
+  "hind_leg_neurosecretory_cell",
+  "middle_leg_motor_neuron",
+  "middle_leg_neurosecretory_cell",
+  "neck_neurosecretory_cell",
+  "neck_pitch_motor_neuron",
+  "neck_roll_motor_neuron",
+  "neck_roll_pitch_motor_neuron",
+  "neck_yaw_motor_neuron",
+  "neurohemal_complex_neurosecretory_cell",
+  "prothorax_neurosecretory_cell",
+  "retrocerebral_complex_neurosecretory_cell",
+  "wing_neurosecretory_cell",
+  "wing_peripheral_intrinsic_neuron",
+  "wing_power_motor_neuron",
+  "wing_steering_motor_neuron",
+  "wing_tension_motor_neuron"
+ ],
+ "reproduction_per_target": [
+  {
+   "seed": "720575941459786963",
+   "targets_in_chunk": 138215,
+   "targets_in_W": 138215,
+   "max_abs_diff_adjusted": 3.3644198538240744e-12,
+   "median_abs_diff_adjusted": 7.460698725481052e-13,
+   "n_live": 110238
+  },
+  {
+   "seed": "720575941586457822",
+   "targets_in_chunk": 138215,
+   "targets_in_W": 138215,
+   "max_abs_diff_adjusted": 2.9913849175500218e-12,
+   "median_abs_diff_adjusted": 7.958078640513122e-13,
+   "n_live": 96361
+  },
+  {
+   "seed": "720575941414796316",
+   "targets_in_chunk": 138215,
+   "targets_in_W": 138215,
+   "max_abs_diff_adjusted": 0.0,
+   "median_abs_diff_adjusted": 0.0,
+   "n_live": 1
+  },
+  {
+   "seed": "720575941612855827",
+   "targets_in_chunk": 138215,
+   "targets_in_W": 138215,
+   "max_abs_diff_adjusted": 2.2382096176443156e-13,
+   "median_abs_diff_adjusted": 2.1316282072803006e-13,
+   "n_live": 92920
+  },
+  {
+   "seed": "720575941624131068",
+   "targets_in_chunk": 138215,
+   "targets_in_W": 138215,
+   "max_abs_diff_adjusted": 2.1671553440683056e-13,
+   "median_abs_diff_adjusted": 2.0961010704922955e-13,
+   "n_live": 74035
+  },
+  {
+   "seed": "720575941564186466",
+   "targets_in_chunk": 138215,
+   "targets_in_W": 138215,
+   "max_abs_diff_adjusted": 1.9895196601282805e-13,
+   "median_abs_diff_adjusted": 1.1723955140041653e-13,
+   "n_live": 102190
+  },
+  {
+   "seed": "720575941505773185",
+   "targets_in_chunk": 138215,
+   "targets_in_W": 138215,
+   "max_abs_diff_adjusted": 7.354117315117037e-13,
+   "median_abs_diff_adjusted": 1.7408297026122455e-13,
+   "n_live": 98542
+  },
+  {
+   "seed": "720575941499230177",
+   "targets_in_chunk": 138215,
+   "targets_in_W": 138215,
+   "max_abs_diff_adjusted": 2.0961010704922955e-13,
+   "median_abs_diff_adjusted": 1.9184653865522705e-13,
+   "n_live": 24224
+  },
+  {
+   "seed": "720575941574877704",
+   "targets_in_chunk": 138215,
+   "targets_in_W": 138215,
+   "max_abs_diff_adjusted": 1.4921397450962104e-13,
+   "median_abs_diff_adjusted": 5.684341886080802e-14,
+   "n_live": 98304
+  },
+  {
+   "seed": "720575941448176477",
+   "targets_in_chunk": 138215,
+   "targets_in_W": 138215,
+   "max_abs_diff_adjusted": 3.304023721284466e-13,
+   "median_abs_diff_adjusted": 1.0658141036401503e-13,
+   "n_live": 116408
+  },
+  {
+   "seed": "720575941578377973",
+   "targets_in_chunk": 138215,
+   "targets_in_W": 138215,
+   "max_abs_diff_adjusted": 2.0961010704922955e-13,
+   "median_abs_diff_adjusted": 2.0250467969162855e-13,
+   "n_live": 9044
+  },
+  {
+   "seed": "720575941569762974",
+   "targets_in_chunk": 138215,
+   "targets_in_W": 138215,
+   "max_abs_diff_adjusted": 0.0,
+   "median_abs_diff_adjusted": 0.0,
+   "n_live": 1
+  },
+  {
+   "seed": "720575941616531157",
+   "targets_in_chunk": 138215,
+   "targets_in_W": 138215,
+   "max_abs_diff_adjusted": 1.5276668818842154e-13,
+   "median_abs_diff_adjusted": 9.947598300641403e-14,
+   "n_live": 90951
+  },
+  {
+   "seed": "720575941408378671",
+   "targets_in_chunk": 138215,
+   "targets_in_W": 138215,
+   "max_abs_diff_adjusted": 1.9184653865522705e-13,
+   "median_abs_diff_adjusted": 1.8474111129762605e-13,
+   "n_live": 43388
+  },
+  {
+   "seed": "720575941523867211",
+   "targets_in_chunk": 138215,
+   "targets_in_W": 138215,
+   "max_abs_diff_adjusted": 2.5224267119483557e-13,
+   "median_abs_diff_adjusted": 1.3145040611561853e-13,
+   "n_live": 87685
+  },
+  {
+   "seed": "720575941413792028",
+   "targets_in_chunk": 138215,
+   "targets_in_W": 138215,
+   "max_abs_diff_adjusted": 1.9895196601282805e-13,
+   "median_abs_diff_adjusted": 9.947598300641403e-14,
+   "n_live": 96228
+  },
+  {
+   "seed": "720575941612946921",
+   "targets_in_chunk": 138215,
+   "targets_in_W": 138215,
+   "max_abs_diff_adjusted": 2.0961010704922955e-13,
+   "median_abs_diff_adjusted": 1.9895196601282805e-13,
+   "n_live": 87694
+  },
+  {
+   "seed": "720575941432366473",
+   "targets_in_chunk": 138215,
+   "targets_in_W": 138215,
+   "max_abs_diff_adjusted": 2.6645352591003757e-13,
+   "median_abs_diff_adjusted": 2.6290081223123707e-13,
+   "n_live": 14280
+  },
+  {
+   "seed": "720575941599510428",
+   "targets_in_chunk": 138215,
+   "targets_in_W": 138215,
+   "max_abs_diff_adjusted": 1.8829382497642655e-13,
+   "median_abs_diff_adjusted": 1.3855583347321954e-13,
+   "n_live": 82828
+  },
+  {
+   "seed": "720575941519454574",
+   "targets_in_chunk": 138215,
+   "targets_in_W": 138215,
+   "max_abs_diff_adjusted": 8.419931418757187e-13,
+   "median_abs_diff_adjusted": 7.638334409421077e-14,
+   "n_live": 111128
+  },
+  {
+   "seed": "720575941393995414",
+   "targets_in_chunk": 138215,
+   "targets_in_W": 138215,
+   "max_abs_diff_adjusted": 1.8118839761882555e-13,
+   "median_abs_diff_adjusted": 1.7408297026122455e-13,
+   "n_live": 48449
+  },
+  {
+   "seed": "720575941482345213",
+   "targets_in_chunk": 138215,
+   "targets_in_W": 138215,
+   "max_abs_diff_adjusted": 3.375077994860476e-13,
+   "median_abs_diff_adjusted": 2.7355895326763857e-13,
+   "n_live": 95012
+  },
+  {
+   "seed": "720575941564903734",
+   "targets_in_chunk": 138215,
+   "targets_in_W": 138215,
+   "max_abs_diff_adjusted": 2.1316282072803006e-13,
+   "median_abs_diff_adjusted": 6.394884621840902e-14,
+   "n_live": 97273
+  },
+  {
+   "seed": "720575941524870500",
+   "targets_in_chunk": 138215,
+   "targets_in_W": 138215,
+   "max_abs_diff_adjusted": 2.0605739337042905e-13,
+   "median_abs_diff_adjusted": 1.9895196601282805e-13,
+   "n_live": 85313
+  },
+  {
+   "seed": "720575941546943668",
+   "targets_in_chunk": 138215,
+   "targets_in_W": 138215,
+   "max_abs_diff_adjusted": 2.5579538487363607e-13,
+   "median_abs_diff_adjusted": 2.2382096176443156e-13,
+   "n_live": 93698
+  },
+  {
+   "seed": "720575941645599826",
+   "targets_in_chunk": 138215,
+   "targets_in_W": 138215,
+   "max_abs_diff_adjusted": 1.7408297026122455e-13,
+   "median_abs_diff_adjusted": 1.1368683772161603e-13,
+   "n_live": 81702
+  },
+  {
+   "seed": "720575941557539236",
+   "targets_in_chunk": 138215,
+   "targets_in_W": 138215,
+   "max_abs_diff_adjusted": 1.7053025658242404e-13,
+   "median_abs_diff_adjusted": 6.750155989720952e-14,
+   "n_live": 98208
+  },
+  {
+   "seed": "720575941660927568",
+   "targets_in_chunk": 138215,
+   "targets_in_W": 138215,
+   "max_abs_diff_adjusted": 3.197442310920451e-12,
+   "median_abs_diff_adjusted": 2.913225216616411e-13,
+   "n_live": 116967
+  },
+  {
+   "seed": "720575941459684036",
+   "targets_in_chunk": 138215,
+   "targets_in_W": 138215,
+   "max_abs_diff_adjusted": 0.0,
+   "median_abs_diff_adjusted": 0.0,
+   "n_live": 1
+  },
+  {
+   "seed": "720575941670106279",
+   "targets_in_chunk": 138215,
+   "targets_in_W": 138215,
+   "max_abs_diff_adjusted": 2.4513724383723456e-13,
+   "median_abs_diff_adjusted": 2.3447910280083306e-13,
+   "n_live": 46351
+  }
+ ],
+ "reproduction_per_target_summary": {
+  "max_abs_diff_adjusted": 3.3644198538240744e-12,
+  "median_of_medians": 1.7408297026122455e-13
+ },
+ "reproduction_effector_bucket_meta": {
+  "recomputed_vs_published_max_abs_diff_adjusted": 1.4459544672718039e-12,
+  "recomputed_vs_published_pairs_over_0.01": 0,
+  "chunk_summed_vs_published_max_abs_diff_adjusted": 3.552713678800501e-15,
+  "chunk_summed_vs_published_pairs_over_0.01": 0,
+  "pairs": 810,
+  "worst_subclasses": {
+   "corpus_allatum_neurosecretory_cell": 0.0,
+   "ab-PDF": 0.0,
+   "abdomen_strand_neuron": 0.0,
+   "digestive_tract_neurosecretory_cell": 0.0,
+   "retrocerebral_complex_neurosecretory_cell": 0.0
+  }
+ },
+ "reproduction_effector_dataverse_meta": {
+  "recomputed_vs_published_max_abs_diff_adjusted": 1.4459544672718039e-12,
+  "recomputed_vs_published_pairs_over_0.01": 0,
+  "chunk_summed_vs_published_max_abs_diff_adjusted": 3.552713678800501e-15,
+  "chunk_summed_vs_published_pairs_over_0.01": 0,
+  "pairs": 810,
+  "worst_subclasses": {
+   "corpus_allatum_neurosecretory_cell": 0.0,
+   "ab-PDF": 0.0,
+   "abdomen_strand_neuron": 0.0,
+   "digestive_tract_neurosecretory_cell": 0.0,
+   "retrocerebral_complex_neurosecretory_cell": 0.0
+  }
+ },
+ "measured_solve_seconds": {
+  "median": 0.020057201385498047,
+  "max": 0.03107762336730957,
+  "gmres_iterations_median": 3.0
+ },
+ "null_N2_draw9000": {
+  "make_seconds": 2.04,
+  "build_W_and_lambda_seconds": 2.69,
+  "lambda_max": 0.9374999999999992,
+  "alpha": 1.0,
+  "n_neurons": 138215,
+  "solve_seconds_median": 0.02578890323638916,
+  "solve_seconds_max": 0.0267789363861084,
+  "gmres_iterations_median": 4.0,
+  "seeds_solved": 30,
+  "median_abs_change_adjusted_effector_vs_measured": 2.2126904019040277,
+  "check": {
+   "edges": 1679101,
+   "out_degree_same": true,
+   "in_degree_same": true,
+   "out_strength_same": true,
+   "in_strength_same": false,
+   "count_multiset_same": true,
+   "pairs_retained": 0.0022643069118534263,
+   "self_loops": 56,
+   "repeated_pairs": 2209,
+   "max_row_weight_sum": 1.0,
+   "label_block_counts_same": false,
+   "boundary_edges_same": false
+  }
+ },
+ "null_N1_draw9000": {
+  "make_seconds": 1.45,
+  "build_W_and_lambda_seconds": 2.83,
+  "lambda_max": 0.9999999999982151,
+  "alpha": 0.990000000001767,
+  "n_neurons": 138215,
+  "solve_seconds_median": 0.0251772403717041,
+  "solve_seconds_max": 0.025459766387939453,
+  "gmres_iterations_median": 4.0,
+  "seeds_solved": 5,
+  "median_abs_change_adjusted_effector_vs_measured": 0.39966353227163154,
+  "check": {
+   "edges": 1679101,
+   "out_degree_same": true,
+   "in_degree_same": true,
+   "out_strength_same": false,
+   "in_strength_same": false,
+   "count_multiset_same": true,
+   "pairs_retained": 1.0,
+   "self_loops": 0,
+   "repeated_pairs": 0,
+   "max_row_weight_sum": 1.0,
+   "label_block_counts_same": true,
+   "boundary_edges_same": true
+  }
+ },
+ "null_N3_draw9000": {
+  "make_seconds": 4.06,
+  "build_W_and_lambda_seconds": 2.97,
+  "lambda_max": 0.7831116725048963,
+  "alpha": 1.0,
+  "n_neurons": 138215,
+  "solve_seconds_median": 0.018290281295776367,
+  "solve_seconds_max": 0.0233919620513916,
+  "gmres_iterations_median": 3.0,
+  "seeds_solved": 5,
+  "median_abs_change_adjusted_effector_vs_measured": 0.10068783385690949,
+  "check": {
+   "edges": 1679101,
+   "out_degree_same": true,
+   "in_degree_same": true,
+   "out_strength_same": true,
+   "in_strength_same": false,
+   "count_multiset_same": true,
+   "pairs_retained": 0.5349523346123908,
+   "self_loops": 1900,
+   "repeated_pairs": 60003,
+   "max_row_weight_sum": 1.0,
+   "label_block_counts_same": true,
+   "boundary_edges_same": false
+  }
+ },
+ "null_N4_draw9000": {
+  "make_seconds": 3.51,
+  "build_W_and_lambda_seconds": 3.28,
+  "lambda_max": 1.0000000000578206,
+  "alpha": 0.9899999999427576,
+  "n_neurons": 138215,
+  "solve_seconds_median": 0.02597832679748535,
+  "solve_seconds_max": 0.026564598083496094,
+  "gmres_iterations_median": 4.0,
+  "seeds_solved": 5,
+  "median_abs_change_adjusted_effector_vs_measured": 2.224301875046912,
+  "check": {
+   "edges": 1679101,
+   "out_degree_same": true,
+   "in_degree_same": true,
+   "out_strength_same": true,
+   "in_strength_same": false,
+   "count_multiset_same": true,
+   "pairs_retained": 0.12559578012281572,
+   "self_loops": 55,
+   "repeated_pairs": 1964,
+   "max_row_weight_sum": 1.0,
+   "label_block_counts_same": false,
+   "boundary_edges_same": true
+  }
+ },
+ "baseline_seconds_per_seed_median": 0.06108808517456055,
+ "synapses_v2": {
+  "rows": 155247357,
+  "row_groups": 1553,
+  "schema": [
+   "id:string",
+   "size:double",
+   "pre_root_id:large_string",
+   "post_root_id:large_string",
+   "X:double",
+   "Y:double",
+   "Z:double",
+   "pre_x:double",
+   "pre_y:double",
+   "pre_z:double",
+   "post_x:double",
+   "post_y:double",
+   "post_z:double",
+   "pre_supervoxel_id:large_string",
+   "post_supervoxel_id:large_string",
+   "neuropil:string",
+   "region:string",
+   "side:string",
+   "neuropil_detailed:string",
+   "acetylcholine:double",
+   "dopamine:double",
+   "gaba:double",
+   "glutamate:double",
+   "histamine:double",
+   "octopamine:double",
+   "serotonin:double",
+   "tyramine:double",
+   "syn_top_nt:string",
+   "syn_top_p:double",
+   "label:int32"
+  ],
+  "neuropil_counts": {
+   "SPS": 3111091,
+   "LO": 12376538,
+   "WED": 1030943,
+   "MesoNM-T2": 8773982,
+   "LOP": 6207060,
+   "IntTct": 3233409,
+   "IPS": 3178728,
+   "EPA": 337380,
+   "AVLP": 9744880,
+   "WTct": 1236805,
+   "GNG": 8665081,
+   "ME": 28694871,
+   "MetaNM-T3": 8728437,
+   "LAL": 2317353,
+   "SAD": 376852,
+   "ABDNM": 4772779,
+   "PLP": 3917610,
+   "AMNP": 1368712,
+   "SLP": 2893306,
+   "SIP": 1174398,
+   "ICL": 2446582,
+   "ProNM-T1": 8757650,
+   "AOTU": 801308,
+   "VES": 1820271,
+   "CRE": 2933532,
+   "LTct": 727862,
+   "SCL": 1558690,
+   "IB": 1364408,
+   "GOR": 432570,
+   "MB_CA": 987380,
+   "PVLP": 1594460,
+   "AMMC": 626843,
+   "FB": 1479964,
+   "FLA": 898946,
+   "LH": 3417822,
+   "AL": 3185804,
+   "HTct": 2024300,
+   "SMP": 4105062,
+   "NTct": 846564,
+   "PRW": 393220,
+   "mVAC": 381371,
+   "ATL": 419050,
+   "EB": 365393,
+   "MB_VL": 408088,
+   "MB_PED": 143840,
+   "MB_ML": 120415,
+   "BU": 46855,
+   "HTct_UTct_T3": 53236,
+   "PB": 229712,
+   "CAN": 132666,
+   "GA": 60112,
+   "AME": 49723,
+   "NTct_UTct_T1": 25679,
+   "WTct_UTct_T2": 86712,
+   "NO": 85253,
+   "LNp_T2": 32562,
+   "LNp_T3": 30816,
+   "AMNp": 716,
+   "ANm": 21024,
+   "LNp_T1": 9054,
+   "Tct": 1164,
+   "cervical_connective": 157,
+   "Xnerve": 287,
+   "mVAC_T3": 5,
+   "outside_ME": 14
+  },
+  "pre_column": "pre_root_id",
+  "pre_in_W_fraction_sample": 0.86495
+ }
+}
