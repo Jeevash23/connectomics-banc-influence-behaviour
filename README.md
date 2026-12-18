@@ -2,7 +2,7 @@
 
 A checked study with code, frozen records and results, by Richard Jeevash (independent researcher, jeevash@richardjeevash.com).
 
-This repository is Study 2 of the paper "Fly connectome predictions against graded null wirings: a whole-brain spiking model and connectome influence on evoked behaviour". Study 1 of that paper is in the repository `connectomics-fly-whole-brain-nulls`. The study's working name was P5, and its protocol, report and code use that name. P1 in those files is Study 1. The full report is `REPORT.md`.
+This repository is Study 2 of the paper "Fly connectome predictions against graded null wirings: a whole-brain spiking model and connectome influence on evoked behaviour". The paper is at https://richardjeevash.com/research-fly-whole-brain-nulls.html. Study 1 of that paper is in the repository `connectomics-fly-whole-brain-nulls`. Release v1.0 of this repository, with its attachments, is archived at Zenodo as doi:10.5281/zenodo.25366081. The study's working name was P5, and its protocol, report and code use that name. P1 in those files is Study 1. The full report is `REPORT.md`.
 
 ## The question
 
@@ -147,4 +147,4 @@ How they were used in this study is set out above under "How the study was run".
 
 ## Citation
 
-Please cite this repository and the paper. `CITATION.cff` has the details.
+Please cite this repository or its Zenodo archive (doi:10.5281/zenodo.25366081) and the paper (https://richardjeevash.com/research-fly-whole-brain-nulls.html). `CITATION.cff` has the details.

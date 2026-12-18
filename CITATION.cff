@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this code or these results, please cite this repository and the paper it belongs to."
+message: "If you use this code or these results, please cite this repository and the paper it belongs to (https://richardjeevash.com/research-fly-whole-brain-nulls.html)."
 title: "Connectome influence and the behaviour evoked by descending neurons in the fly: code, frozen protocol, sealed outcome table and results"
 abstract: "A pre-set test of whether BANC's linear connectome influence predicts the behaviour evoked by activating 55 descending-neuron types of the fruit fly, against four families of null wiring and three simple baselines. Influence scores 0.711 in macro-averaged AUROC, clearly above degree-preserving and boundary-preserving rewiring and within the pre-set margin of cell-type rewiring and of a weight shuffle. The strongest single path does as well. The score above chance is carried by the best-studied descending types. This is Study 2 of the paper 'Fly connectome predictions against graded null wirings: a whole-brain spiking model and connectome influence on evoked behaviour'."
 type: software
@@ -12,6 +12,14 @@ version: 1.0.0
 date-released: 2026-12-17
 license: MIT
 repository-code: "https://github.com/Jeevash23/connectomics-banc-influence-behaviour"
+doi: 10.5281/zenodo.25366081
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25366081"
+    description: "Zenodo archive of release v1.0, with its attachments"
+  - type: url
+    value: "https://richardjeevash.com/research-fly-whole-brain-nulls.html"
+    description: "The paper"
 keywords:
   - connectomics
   - Drosophila melanogaster
